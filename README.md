@@ -28,11 +28,12 @@ Pattern Electroretinograms record the bioelectrical response of retinal ganglion
 ```text
 ├── src/
 │   ├── Main.R          # Complete R script for FDA & TDA pipeline
+│   ├── FNTA Project.Rproj          # R Project file for easier execution
 ├── perg-ioba-dataset-1.0.0.zip   # Raw PhysioNet PERG-IOBA dataset archive
 ├── Docs/
 │   ├── FNTA_report.pdf               # Exam report
 │   ├── results_summary.txt           # Output Text
-├── Functional and Topological Analysis of PERG Signals.pdf # Slides for FNTA presentation
+│   ├── Functional and Topological Analysis of PERG Signals.pdf # Slides for FNTA presentation
 ├── plots/                        # Generated figures used in the report and slides
 │   ├── fig1_mean_perg_curves.png
 │   ├── fig2_landmark_registration.png
