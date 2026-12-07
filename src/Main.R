@@ -1,8 +1,3 @@
-# ==============================================================================
-# FUNCTIONAL & TOPOLOGICAL DATA ANALYSIS OF PERG-IOBA DATASET
-# Clean, lightweight script (RStudio on Windows)
-# ==============================================================================
-
 # 1. LOAD LIBRARIES ------------------------------------------------------------
 library(fda)
 library(fda.usc)
