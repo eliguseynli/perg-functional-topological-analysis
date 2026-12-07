@@ -54,8 +54,8 @@ Pattern Electroretinograms record the bioelectrical response of retinal ganglion
    install.packages(c("fda", "fda.usc", "ddalpha", "TDA", "data.table", "rstudioapi"))
    ```
 3. **Execution:**
-   * Place `perg_ftda_analysis.R` and `perg-ioba-dataset-1.0.0.zip` in the same working directory.
-   * Open `perg_ftda_analysis.R` in RStudio and run the script from top to bottom. It automatically unzips the data, runs all FDA and TDA models, prints summary statistics to the console, and exports all figures to `/plots`.
+   * Place `Main.R` and `perg-ioba-dataset-1.0.0.zip` in the same working directory.
+   * Open `Main.R` in RStudio and run the script from top to bottom. It automatically unzips the data, runs all FDA and TDA models, prints summary statistics to the console, and exports all figures to `/plots`.
 
 ---
 
