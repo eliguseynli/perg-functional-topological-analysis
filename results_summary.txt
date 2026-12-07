@@ -1,0 +1,196 @@
+=================================================================
+1. DATA EXTRACTION & PREPROCESSING (PERG-IOBA DATASET)
+=================================================================
+Total metadata records: 336 
+
+      Normal Pathological 
+         106          230 
+
+Top 8 Primary Diagnoses:
+
+                         Normal            Retinitis pigmentosa 
+                            106                              47 
+              Macular dystrophy               Stargardt disease 
+                             33                              16 
+             Cone-Rod dystrophy Chorioretinopathy Birdshot type 
+                             14                              12 
+        Inherited optic atrophy          Autoimmune retinopathy 
+                             10                               8 
+
+Found waveform CSV files: 336 
+Sample CSV columns: TIME_1, RE_1, LE_1 
+Number of time points per waveform: 255 
+Time domain: [0.00, 250.00] ms (255 grid points)
+
+Clean Baseline Eye-Level Sample Size: 562 eyes from 281 subjects
+
+      Normal Pathological 
+         196          366 
+
+=================================================================
+PART A1: BASIS REPRESENTATION (B-SPLINE VS FOURIER) & GCV SMOOTHING
+=================================================================
+  nbasis RMSE_Bspline RMSE_Fourier
+1     11    0.5034869    0.5863939
+2     15    0.4436403    0.4829672
+3     21    0.2939697    0.3697593
+4     25    0.2466124    0.3375549
+5     31    0.2136770    0.3030368
+6     41    0.1632411    0.2411537
+Optimal GCV log10(lambda) = -1.25 -> lambda = 5.6234e-02 (df = 119.22)
+null device 
+          1 
+
+=================================================================
+PART A2: LANDMARK & CONTINUOUS REGISTRATION (PHASE VS AMPLITUDE)
+=================================================================
+Unregistered P50 latency: Mean = 68.24 ms, SD = 16.93 ms
+Unregistered N95 latency: Mean = 135.70 ms, SD = 20.34 ms
+Progress:  Each dot is a curve
+..................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+Progress:  Each dot is a curve
+........................................................................................................................
+Phase-Amplitude Decomposition (Continuous Reg): MSE_total=1920.381, MSE_amp=1893.628, MSE_phase=-154.394, R2_phase=-0.080
+null device 
+          1 
+
+=================================================================
+PART A3: FUNCTIONAL PCA (FPCA) & VARIMAX ROTATION
+=================================================================
+Proportion of variance explained by first 4 harmonics:
+[1] 1 0 0 0
+Cumulative variance explained (PC1-PC3): 1 
+Variance proportion after VARIMAX rotation:
+[1] 0.8430 0.1539 0.0000 0.0031
+Wilcoxon test on PC1 scores (Normal vs Pathological): p = 0.8681729 
+Wilcoxon test on PC2 scores (Normal vs Pathological): p = 0.06755587 
+[1] "done"
+[1] "done"
+null device 
+          1 
+
+=================================================================
+PART A4: FANOVA & FUNCTIONAL REGRESSION MODELS
+=================================================================
+FANOVA (Normal vs Pathological): Max F(t) = 53.92 (95% crit = 3.86), Mean RSQ(t) = -0.4645
+===========================================
+PART A1: BASIS REPRESENTATION (B-SPLINE VS FOURIER) & GCV SMOOTHING
+=================================================================
+  nbasis RMSE_Bspline RMSE_Fourier
+1     11    0.5034869    0.5863939
+2     15    0.4436403    0.4829672
+3     21    0.2939697    0.3697593
+4     25    0.2466124    0.3375549
+5     31    0.2136770    0.3030368
+6     41    0.1632411    0.2411537
+Optimal GCV log10(lambda) = -1.25 -> lambda = 5.6234e-02 (df = 119.22)
+null device 
+          1 
+
+=================================================================
+PART A2: LANDMARK & CONTINUOUS REGISTRATION (PHASE VS AMPLITUDE)
+=================================================================
+Unregistered P50 latency: Mean = 68.24 ms, SD = 16.93 ms
+Unregistered N95 latency: Mean = 135.70 ms, SD = 20.34 ms
+Progress:  Each dot is a curve
+..................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+Progress:  Each dot is a curve
+........................................................................................................................
+Phase-Amplitude Decomposition (Continuous Reg): MSE_total=1920.381, MSE_amp=1893.628, MSE_phase=-154.394, R2_phase=-0.080
+null device 
+          1 
+
+=================================================================
+PART A3: FUNCTIONAL PCA (FPCA) & VARIMAX ROTATION
+=================================================================
+Proportion of variance explained by first 4 harmonics:
+[1] 1 0 0 0
+Cumulative variance explained (PC1-PC3): 1 
+Variance proportion after VARIMAX rotation:
+[1] 0.8430 0.1539 0.0000 0.0031
+Wilcoxon test on PC1 scores (Normal vs Pathological): p = 0.8681729 
+Wilcoxon test on PC2 scores (Normal vs Pathological): p = 0.06755587 
+[1] "done"
+[1] "done"
+null device 
+          1 
+
+=================================================================
+PART A4: FANOVA & FUNCTIONAL REGRESSION MODELS
+=================================================================
+FANOVA (Normal vs Pathological): Max F(t) = 53.92 (95% crit = 3.86), Mean RSQ(t) = -0.4645
+====
+PART A2: LANDMARK & CONTINUOUS REGISTRATION (PHASE VS AMPLITUDE)
+=================================================================
+Unregistered P50 latency: Mean = 68.24 ms, SD = 16.93 ms
+Unregistered N95 latency: Mean = 135.70 ms, SD = 20.34 ms
+Progress:  Each dot is a curve
+..................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+Progress:  Each dot is a curve
+........................................................................................................................
+Phase-Amplitude Decomposition (Continuous Reg): MSE_total=1920.381, MSE_amp=1893.628, MSE_phase=-154.394, R2_phase=-0.080
+null device 
+          1 
+
+=================================================================
+PART A3: FUNCTIONAL PCA (FPCA) & VARIMAX ROTATION
+=================================================================
+Proportion of variance explained by first 4 harmonics:
+[1] 1 0 0 0
+Cumulative variance explained (PC1-PC3): 1 
+Variance proportion after VARIMAX rotation:
+[1] 0.8430 0.1539 0.0000 0.0031
+Wilcoxon test on PC1 scores (Normal vs Pathological): p = 0.8681729 
+Wilcoxon test on PC2 scores (Normal vs Pathological): p = 0.06755587 
+[1] "done"
+[1] "done"
+null device 
+          1 
+
+=================================================================
+PART A4: FANOVA & FUNCTIONAL REGRESSION MODELS
+=================================================================
+FANOVA (Normal vs Pathological): Max F(t) = 53.92 (95% crit = 3.86), Mean RSQ(t) = -0.4645
+rier
+1     11    0.5034869    0.5863939
+2     15    0.4436403    0.4829672
+3     21    0.2939697    0.3697593
+4     25    0.2466124    0.3375549
+5     31    0.2136770    0.3030368
+6     41    0.1632411    0.2411537
+Optimal GCV log10(lambda) = -1.25 -> lambda = 5.6234e-02 (df = 119.22)
+null device 
+          1 
+
+=================================================================
+PART A2: LANDMARK & CONTINUOUS REGISTRATION (PHASE VS AMPLITUDE)
+=================================================================
+Unregistered P50 latency: Mean = 68.24 ms, SD = 16.93 ms
+Unregistered N95 latency: Mean = 135.70 ms, SD = 20.34 ms
+Progress:  Each dot is a curve
+..................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+Progress:  Each dot is a curve
+........................................................................................................................
+Phase-Amplitude Decomposition (Continuous Reg): MSE_total=1920.381, MSE_amp=1893.628, MSE_phase=-154.394, R2_phase=-0.080
+null device 
+          1 
+
+=================================================================
+PART A3: FUNCTIONAL PCA (FPCA) & VARIMAX ROTATION
+=================================================================
+Proportion of variance explained by first 4 harmonics:
+[1] 1 0 0 0
+Cumulative variance explained (PC1-PC3): 1 
+Variance proportion after VARIMAX rotation:
+[1] 0.8430 0.1539 0.0000 0.0031
+Wilcoxon test on PC1 scores (Normal vs Pathological): p = 0.8681729 
+Wilcoxon test on PC2 scores (Normal vs Pathological): p = 0.06755587 
+[1] "done"
+[1] "done"
+null device 
+          1 
+
+=================================================================
+PART A4: FANOVA & FUNCTIONAL REGRESSION MODELS
+=================================================================
+FANOVA (Normal vs Pathological): Max F(t) = 53.92 (95% crit = 3.86), Mean RSQ(t) = -0.4645
